@@ -3,6 +3,7 @@ package com.example.TomatoLLD.models;
 import lombok.Getter;
 import lombok.Setter;
 
+import java.util.ArrayList;
 import java.util.List;
 
 @Getter
@@ -13,7 +14,7 @@ public class Restaurant {
     private int restaurantId;
     String name;
     String location;
-    List<MenuItem> menu;
+    List<MenuItem> menu =new ArrayList<>();
 
     public Restaurant(String name, String location){
         this.name = name;
