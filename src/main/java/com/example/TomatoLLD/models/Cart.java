@@ -11,29 +11,29 @@ import java.util.List;
 @Setter
 public class Cart {
     Restaurant restaurant;
-    List<MenuItems> items = new ArrayList<>();
+    List<MenuItem> items = new ArrayList<>();
 
     public Cart(){
         restaurant = null;
     }
 
     // add Items in cart
-    void addItem(MenuItems item){
+    public void addItem(MenuItem item){
         if(restaurant == null){
             System.out.println("Cart : Set a Restaurant before adding items");
         }
         items.add(item);
     }
 
-    double getTotalCost(){
+    public double getTotalCost(){
         double sum = 0;
-        for(MenuItems items : items){
+        for(MenuItem items : items){
             sum += items.getPrice();
         }
         return sum;
     }
 
-    boolean isEmpty(){
+    public boolean isEmpty(){
         return restaurant == null || items.isEmpty();
     }
 

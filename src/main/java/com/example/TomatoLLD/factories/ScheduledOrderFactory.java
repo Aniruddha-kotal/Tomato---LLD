@@ -7,8 +7,15 @@ import java.util.List;
 
 public class ScheduledOrderFactory implements OrderFactory{
 
+    private String scheduleTime;
+
+    public ScheduledOrderFactory(String scheduleTime){
+        this.scheduleTime = scheduleTime;
+    }
+
+
     @Override
-    public Order createOrder(User user, Cart cart, Restaurant restaurant, List<MenuItems> menuItems, PaymentStrategy paymentStrategy, double totalCost, String orderType) {
+    public Order createOrder(User user, Cart cart, Restaurant restaurant, List<MenuItem> menuItems, PaymentStrategy paymentStrategy, double totalCost, String orderType) {
         Order order = null;
 
         if (orderType.equals("Delivery")) {

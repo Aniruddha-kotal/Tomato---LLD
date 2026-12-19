@@ -14,7 +14,7 @@ public abstract class Order {
 
 
     int orderId;
-    List<MenuItems> items;
+    List<MenuItem> items;
     User user;
     Restaurant restaurant;
     PaymentStrategy paymentStrategy;

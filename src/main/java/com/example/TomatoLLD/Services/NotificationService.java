@@ -1,9 +1,8 @@
 package com.example.TomatoLLD.Services;
 
-import com.example.TomatoLLD.models.MenuItems;
+import com.example.TomatoLLD.models.MenuItem;
 import com.example.TomatoLLD.models.Order;
 
-import java.awt.*;
 import java.util.List;
 
 public class NotificationService {
@@ -16,8 +15,8 @@ public class NotificationService {
         System.out.println("Restaurant: " + order.getRestaurant().getName());
         System.out.println("Items Ordered:");
 
-        List<MenuItems> items = order.getItems();
-        for (MenuItems item : items) {
+        List<MenuItem> items = order.getItems();
+        for (MenuItem item : items) {
             System.out.println("   - " + item.getName() + " (₹" + item.getPrice() + ")");
         }
 

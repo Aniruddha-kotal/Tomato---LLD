@@ -8,7 +8,7 @@ import java.util.List;
 
 public class NowOrderFactory implements OrderFactory{
 
-    public Order createOrder(User user, Cart cart, Restaurant restaurant, List<MenuItems> menuItems,
+    public Order createOrder(User user, Cart cart, Restaurant restaurant, List<MenuItem> menuItems,
                              PaymentStrategy paymentStrategy, double totalCost, String orderType){
 
         Order order = null;

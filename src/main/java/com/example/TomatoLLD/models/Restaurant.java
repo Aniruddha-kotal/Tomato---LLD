@@ -13,11 +13,15 @@ public class Restaurant {
     private int restaurantId;
     String name;
     String location;
-    List<MenuItems> menu;
+    List<MenuItem> menu;
 
     public Restaurant(String name, String location){
         this.name = name;
         this.location = location;
         this.restaurantId = ++nextRestaurantId;
+    }
+
+    public void addMenuItem(MenuItem item) {
+        menu.add(item);
     }
 }
